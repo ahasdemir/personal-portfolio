@@ -1,9 +1,9 @@
-function Loading() {
+export default function Loading() {
   return (
-    <div className="min-h-screen flex items-center justify-center">
-      <div 
-        className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600" 
-        role="status" 
+    <div className="py-24 flex items-center justify-center">
+      <div
+        className="animate-spin rounded-full h-5 w-5 border-2 border-neutral-200 dark:border-neutral-800 border-t-neutral-900 dark:border-t-neutral-100"
+        role="status"
         aria-label="Loading"
       >
         <span className="sr-only">Loading...</span>
@@ -11,5 +11,3 @@ function Loading() {
     </div>
   )
 }
-
-export default Loading

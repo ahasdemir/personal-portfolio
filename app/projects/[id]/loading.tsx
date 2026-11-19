@@ -1,12 +1,27 @@
 export default function Loading() {
   return (
-    <div className="space-y-6 animate-pulse" role="status" aria-busy="true" aria-label="Loading project details">
-      <div className="h-8 bg-gray-200 dark:bg-gray-700 rounded w-1/3" aria-hidden="true"></div>
-      <div className="h-64 bg-gray-200 dark:bg-gray-700 rounded" aria-hidden="true"></div>
-      <div className="space-y-2">
-        <div className="h-4 bg-gray-200 dark:bg-gray-700 rounded" aria-hidden="true"></div>
-        <div className="h-4 bg-gray-200 dark:bg-gray-700 rounded w-2/3" aria-hidden="true"></div>
+    <section
+      className="space-y-6 animate-pulse"
+      role="status"
+      aria-busy="true"
+      aria-label="Loading project details"
+    >
+      <div
+        className="h-4 bg-neutral-100 dark:bg-neutral-900 rounded w-20"
+        aria-hidden="true"
+      />
+      <div className="space-y-2" aria-hidden="true">
+        <div className="h-7 bg-neutral-100 dark:bg-neutral-900 rounded w-1/2" />
+        <div className="h-4 bg-neutral-100 dark:bg-neutral-900 rounded w-3/4" />
       </div>
-    </div>
+      <div
+        className="aspect-video bg-neutral-100 dark:bg-neutral-900 rounded-md border border-neutral-200 dark:border-neutral-800"
+        aria-hidden="true"
+      />
+      <div className="space-y-2" aria-hidden="true">
+        <div className="h-4 bg-neutral-100 dark:bg-neutral-900 rounded" />
+        <div className="h-4 bg-neutral-100 dark:bg-neutral-900 rounded w-2/3" />
+      </div>
+    </section>
   )
 }

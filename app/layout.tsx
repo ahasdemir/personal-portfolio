@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     default: 'Ahmet Hasdemir',
     template: '%s | Ahmet Hasdemir',
   },
-  description: 'Ahmet Hasdemir\'s personal website.',
+  description: "Ahmet Hasdemir's personal website.",
   icons: {
     icon: '/favicon.webp',
   },
   openGraph: {
     title: 'Ahmet Hasdemir',
-    description: 'Ahmet Hasdemir\'s personal website.',
+    description: "Ahmet Hasdemir's personal website.",
     url: baseUrl,
     siteName: 'Ahmet Hasdemir',
     locale: 'en_US',
@@ -58,6 +58,7 @@ export default function RootLayout({
     <html
       lang="en"
       className={clsx(
+        GeistSans.className,
         GeistSans.variable,
         GeistMono.variable
       )}
@@ -70,9 +71,9 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
       </head>
-      <body className="antialiased max-w-xl mx-4 mt-8 lg:mx-auto text-black bg-white dark:text-white dark:bg-black">
+      <body className="antialiased max-w-xl mx-auto px-4 mt-8 text-neutral-900 bg-white dark:text-neutral-100 dark:bg-neutral-950">
         <ErrorBoundary>
-          <main className="flex-auto min-w-0 mt-6 flex flex-col px-2 md:px-0">
+          <main className="flex-auto min-w-0 mt-6 flex flex-col">
             <Navbar />
             {children}
             <Footer />

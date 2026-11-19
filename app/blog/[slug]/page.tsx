@@ -3,6 +3,7 @@ import { CustomMDX } from 'app/components/mdx'
 import { formatDate, getBlogPosts } from 'app/blog/utils'
 import { baseUrl } from 'app/sitemap'
 import { Metadata } from 'next'
+import { BackLink, SectionHeading } from 'app/components/ui'
 
 type BlogPageParams = { params: { slug: string } }
 
@@ -14,7 +15,9 @@ export async function generateStaticParams() {
   }))
 }
 
-export function generateMetadata({ params }: BlogPageParams): Metadata | undefined {
+export function generateMetadata({
+  params,
+}: BlogPageParams): Metadata | undefined {
   let post = getBlogPosts().find((post) => post.slug === params.slug)
   if (!post) {
     return
@@ -80,36 +83,36 @@ export default function Blog({ params }: BlogPageParams) {
             url: `${baseUrl}/blog/${post.slug}`,
             author: {
               '@type': 'Person',
-              name: 'My Portfolio',
+              name: 'Ahmet Hasdemir',
             },
           }),
         }}
       />
-      <h1 className="title font-semibold text-2xl tracking-tighter">
-        {post.metadata.title}
-      </h1>
-      <div className="flex justify-between items-center mt-2 mb-8 text-sm">
-        <p className="text-sm text-neutral-600 dark:text-neutral-400">
+      <BackLink href="/blog">Blog</BackLink>
+      <header className="mb-8">
+        <h1 className="title text-2xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
+          {post.metadata.title}
+        </h1>
+        <p className="mt-2 text-xs text-neutral-500 dark:text-neutral-400 tabular-nums">
           {formatDate(post.metadata.publishedAt)}
-        </p>      </div>
-      <article className="prose">
+        </p>
+      </header>
+      <article className="prose text-sm">
         <CustomMDX source={post.content} />
       </article>
-        <div className="mt-16 border-t border-neutral-200 dark:border-neutral-800 pt-8">
-        <h3 className="flex justify-center font-semibold text-lg mb-4">Subscribe to my newsletter</h3>
-        <div className="flex justify-center md:justify-center overflow-hidden max-w-full">
-          <iframe 
-            src="https://ahmethasdemir.substack.com/embed" 
-            width="100%" 
-            height="320" 
-            className="max-w-[480px] dark:invert dark:grayscale"            style={{ 
-              border: '1px solid rgb(229, 231, 235)',
-              background: 'transparent',
-            }} 
-            frameBorder="0" 
+      <div className="mt-12">
+        <SectionHeading>Newsletter</SectionHeading>
+        <div className="flex justify-center overflow-hidden max-w-full">
+          <iframe
+            src="https://ahmethasdemir.substack.com/embed"
+            width="100%"
+            height="320"
+            className="max-w-[480px] rounded-md border border-neutral-200 dark:border-neutral-800 dark:invert dark:grayscale"
+            style={{ background: 'transparent' }}
+            frameBorder="0"
             scrolling="no"
             title="Substack newsletter subscription"
-          ></iframe>
+          />
         </div>
       </div>
     </section>

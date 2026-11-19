@@ -1,6 +1,7 @@
 'use client'
 
 import { Component, ErrorInfo, ReactNode } from 'react'
+import { actionButtonStyles } from './ui'
 
 interface Props {
   children: ReactNode
@@ -13,10 +14,10 @@ interface State {
 
 export class ErrorBoundary extends Component<Props, State> {
   public state: State = {
-    hasError: false
+    hasError: false,
   }
 
-  public static getDerivedStateFromError(error: Error): State {
+  public static getDerivedStateFromError(_error: Error): State {
     return { hasError: true }
   }
 
@@ -30,25 +31,29 @@ export class ErrorBoundary extends Component<Props, State> {
 
   public render() {
     if (this.state.hasError) {
-      return this.props.fallback || (
-        <div className="min-h-screen flex items-center justify-center" role="alert">
-          <div className="text-center p-8">
-            <h1 className="text-2xl font-bold text-gray-800 dark:text-gray-200 mb-4">
+      return (
+        this.props.fallback || (
+          <section className="py-24" role="alert">
+            <h1 className="text-2xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100 mb-2">
               Something went wrong
             </h1>
-            <p className="text-gray-600 dark:text-gray-400 mb-6" id="error-description">
-              We apologize for the inconvenience. Please try refreshing the page.
+            <p
+              className="text-sm text-neutral-600 dark:text-neutral-400 mb-6"
+              id="error-description"
+            >
+              An unexpected error occurred. Please try again.
             </p>
             <button
+              type="button"
               onClick={this.resetErrorBoundary}
-              className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+              className={actionButtonStyles.primary}
               aria-label="Reset error and try again"
               aria-describedby="error-description"
             >
-              Try Again
+              Try again
             </button>
-          </div>
-        </div>
+          </section>
+        )
       )
     }
 
