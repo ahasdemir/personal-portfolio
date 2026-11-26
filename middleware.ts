@@ -5,6 +5,7 @@ const shortlinks = {
   spotify: 'https://open.spotify.com/user/70itmne002vph0cs64cg4ljhk?si=4937f204e62a4f35',
   github: 'https://github.com/ahasdemir',
   letterboxd: 'https://letterboxd.com/hayiristemiyorm/',
+  tse: 'https://onedrive.live.com/:p:/g/personal/13B0658411F1DBDB/IQCsiMPSmXSqTILsF5b2_jG4AcDSPu8SFoFDp4ERPUVLsU8?resid=13B0658411F1DBDB%21sd2c388ac74994caa82ec1796f6fe31b8&ithint=file%2Cpptx&e=ka6FgQ&migratedtospo=true',
 };
 
 export function middleware(request: NextRequest) {
