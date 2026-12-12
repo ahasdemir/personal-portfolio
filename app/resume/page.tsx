@@ -11,8 +11,8 @@ export const metadata = {
 }
 
 const contactLinks = [
-  { href: 'mailto:ahmethasdemir000@gmail.com', label: 'ahmethasdemir000@gmail.com' },
-  { href: 'https://hasdemir.vercel.app', label: 'hasdemir.vercel.app' },
+  { href: 'mailto:ahmet@hasdemir.me', label: 'ahmet@hasdemir.me' },
+  { href: 'https://hasdemir.me', label: 'hasdemir.me' },
   { href: 'https://github.com/ahasdemir', label: 'GitHub' },
   { href: 'https://linkedin.com/in/ahasdemir', label: 'LinkedIn' },
 ]
