@@ -57,6 +57,37 @@ export default function ResumePage() {
             <div>
               <div className="flex items-baseline justify-between gap-4">
                 <h3 className="text-sm font-medium text-neutral-900 dark:text-neutral-100">
+                  Hacettepe Management Consulting Club (HMCC)
+                </h3>
+                <span className="text-xs text-neutral-500 dark:text-neutral-400 tabular-nums shrink-0">
+                  Oct 2026 – Present
+                </span>
+              </div>
+              <p className="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5 mb-2.5">
+                Finance Coordinator · Ankara, Türkiye
+              </p>
+              <ul className="list-disc pl-5 text-sm text-neutral-700 dark:text-neutral-300 space-y-1.5 leading-relaxed">
+                <li>
+                  <strong className="font-medium text-neutral-900 dark:text-neutral-100">
+                    Research &amp; Co-authorship:
+                  </strong>{' '}
+                  Co-authored the club&rsquo;s 2027 outlook and a BIST 30
+                  valuation table built from reported financials; co-author on
+                  future reports.
+                </li>
+                <li>
+                  <strong className="font-medium text-neutral-900 dark:text-neutral-100">
+                    Sponsorship &amp; Venue:
+                  </strong>{' '}
+                  Leads sponsorship outreach and foyer arrangements for club
+                  events, from prospect list to signed agreements.
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div className="flex items-baseline justify-between gap-4">
+                <h3 className="text-sm font-medium text-neutral-900 dark:text-neutral-100">
                   DenizBank
                 </h3>
                 <span className="text-xs text-neutral-500 dark:text-neutral-400 tabular-nums shrink-0">
@@ -113,9 +144,6 @@ export default function ResumePage() {
                 &amp; Real Analysis III, Machine Learning for Economists,
                 Financial Markets, Differential Equations.
               </p>
-              <p className="text-xs text-neutral-500 dark:text-neutral-400 mt-1">
-                Hacettepe Economics Club – Finance Committee
-              </p>
             </div>
 
             <div>
@@ -132,6 +160,63 @@ export default function ResumePage() {
               </p>
             </div>
           </div>
+        </div>
+
+        <div>
+          <SectionHeading>Selected Projects</SectionHeading>
+          <ul className="space-y-3 text-sm text-neutral-700 dark:text-neutral-300">
+            <li>
+              <a
+                href="https://github.com/ahasdemir/QuantSuite"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-neutral-900 dark:text-neutral-100 underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-100"
+              >
+                QuantSuite
+              </a>{' '}
+              — multi-asset option pricing with Black-Scholes-Merton and
+              Garman-Kohlhagen, vectorised Greeks, Newton-Raphson implied
+              volatility and 3D volatility surfaces.
+            </li>
+            <li>
+              <a
+                href="https://github.com/ahasdemir/Algo-Risk-Monitor"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-neutral-900 dark:text-neutral-100 underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-100"
+              >
+                Algo-Risk Monitor
+              </a>{' '}
+              — portfolio risk dashboard: efficient frontier from 10,000+ Monte
+              Carlo paths, parametric and historical VaR, GBM scenario
+              projections.
+            </li>
+            <li>
+              <a
+                href="https://gpa.hasdemir.me"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-neutral-900 dark:text-neutral-100 underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-100"
+              >
+                GPA &amp; CGPA Estimator
+              </a>{' '}
+              — parses e-Devlet and BİLSİS transcript PDFs in the browser,
+              verifies each semester against the official GPA, and solves for
+              the grades a target CGPA requires.
+            </li>
+            <li>
+              <a
+                href="https://github.com/ahasdemir/fithash"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-neutral-900 dark:text-neutral-100 underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-100"
+              >
+                FitHash
+              </a>{' '}
+              — offline-first React Native training tracker with Epley-based
+              1RM autoregulation and wearable sync.
+            </li>
+          </ul>
         </div>
 
         <div>
@@ -184,7 +269,8 @@ export default function ResumePage() {
         <div>
           <SectionHeading>Certificates &amp; Training</SectionHeading>
           <ul className="list-disc pl-5 text-sm text-neutral-700 dark:text-neutral-300 space-y-1.5">
-            <li>HackerRank SQL (Intermediate) – Verified Skill</li>
+            <li>Python — Kaggle (advanced data manipulation, vectorisation)</li>
+            <li>HackerRank SQL (Intermediate) — Verified Skill</li>
           </ul>
         </div>
       </div>
